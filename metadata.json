@@ -1,0 +1,8 @@
+{
+  "name": "Forge Workforce Intelligence",
+  "description": "AI-powered employee attrition analytics, predictive workforce modeling, and retention scenario simulator for Forge Oil and Gas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
